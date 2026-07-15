@@ -1,0 +1,524 @@
+# Spanish (Spain) translation for Smartcode Live Chat
+# Copyright (C) 2026 Smartcode Live Chat
+# This file is distributed under the GPL-2.0+ license.
+msgid ""
+msgstr ""
+"Project-Id-Version: Smartcode Live Chat 1.0.0\n"
+"Report-Msgid-Bugs-To: https://smartcode.net/live-chat\n"
+"POT-Creation-Date: 2024-01-01 00:00:00+00:00\n"
+"PO-Revision-Date: 2024-01-01 00:00:00+00:00\n"
+"Last-Translator: Smartcode Live Chat\n"
+"Language-Team: Spanish (Spain)\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Smartcode Live Chat\n"
+"Domain: smartcode-live-chat\n"
+
+msgid "Smart Chat"
+msgstr "Smart Chat"
+
+msgid "A live chat plugin for WordPress. Connect customers with agents in real time."
+msgstr "Un plugin de chat en vivo para WordPress. Conecta clientes con agentes en tiempo real."
+
+msgid "Chat Agent"
+msgstr "Agente de Chat"
+
+msgid "Chat Manager"
+msgstr "Gestor de Chat"
+
+msgid "Every 2 Minutes (Smart Chat)"
+msgstr "Cada 2 minutos (Smart Chat)"
+
+msgid "Hello! How can we help you today?"
+msgstr "¡Hola! ¿En qué podemos ayudarte hoy?"
+
+msgid "We are currently offline. Please leave us a message."
+msgstr "En este momento no estamos disponibles. Por favor, déjanos un mensaje."
+
+msgid "Live Chat"
+msgstr "Chat en vivo"
+
+msgid "Leave a Message"
+msgstr "Dejar un mensaje"
+
+msgid "Start a conversation"
+msgstr "Iniciar una conversación"
+
+msgid "Your Name"
+msgstr "Tu nombre"
+
+msgid "Your Name *"
+msgstr "Tu nombre *"
+
+msgid "Your Email"
+msgstr "Tu correo electrónico"
+
+msgid "Your Email *"
+msgstr "Tu correo electrónico *"
+
+msgid "Phone (optional)"
+msgstr "Teléfono (opcional)"
+
+msgid "How can we help you?"
+msgstr "¿Cómo podemos ayudarte?"
+
+msgid "Start Chat"
+msgstr "Iniciar chat"
+
+msgid "Connecting..."
+msgstr "Conectando..."
+
+msgid "Waiting for an agent..."
+msgstr "Esperando a un agente..."
+
+msgid "You are next in queue!"
+msgstr "¡Eres el siguiente en la cola!"
+
+msgid "Chats before you: %d"
+msgstr "Chats antes que tú: %d"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Are you sure you want to cancel?"
+msgstr "¿Seguro que quieres cancelar?"
+
+msgid "You have left the queue."
+msgstr "Has salido de la cola."
+
+msgid "Type a message..."
+msgstr "Escribe un mensaje..."
+
+msgid "Send"
+msgstr "Enviar"
+
+msgid "Sending..."
+msgstr "Enviando..."
+
+msgid "End Chat"
+msgstr "Finalizar chat"
+
+msgid "Chat has ended. Thank you!"
+msgstr "El chat ha finalizado. ¡Gracias!"
+
+msgid "Please rate this chat"
+msgstr "Por favor, valora este chat"
+
+msgid "Rating"
+msgstr "Valoración"
+
+msgid "Thank you for your feedback!"
+msgstr "¡Gracias por tu valoración!"
+
+msgid "Send me the transcript"
+msgstr "Enviarme la transcripción"
+
+msgid "Transcript sent to your email."
+msgstr "Transcripción enviada a tu correo."
+
+msgid "Could not send transcript. Please try again."
+msgstr "No se pudo enviar la transcripción. Por favor, inténtalo de nuevo."
+
+msgid "Start New Chat"
+msgstr "Iniciar nuevo chat"
+
+msgid "Subject"
+msgstr "Asunto"
+
+msgid "Your message *"
+msgstr "Tu mensaje *"
+
+msgid "Send Message"
+msgstr "Enviar mensaje"
+
+msgid "Your message has been sent. We will get back to you soon."
+msgstr "Tu mensaje ha sido enviado. Nos pondremos en contacto contigo pronto."
+
+msgid "You"
+msgstr "Tú"
+
+msgid "Agent"
+msgstr "Agente"
+
+msgid "Minimize"
+msgstr "Minimizar"
+
+msgid "Open chat"
+msgstr "Abrir chat"
+
+msgid "Chat"
+msgstr "Chat"
+
+msgid "Name or email…"
+msgstr "Nombre o correo…"
+
+msgid "Please fill in all required fields."
+msgstr "Por favor, completa todos los campos obligatorios."
+
+msgid "Name and a valid email are required."
+msgstr "El nombre y un correo electrónico válido son obligatorios."
+
+msgid "Could not create session. Please try again."
+msgstr "No se pudo crear la sesión. Por favor, inténtalo de nuevo."
+
+msgid "You are in the queue. An agent will be with you shortly."
+msgstr "Estás en la cola. Un agente estará contigo en breve."
+
+msgid "Chat Message"
+msgstr "Mensaje de chat"
+
+msgid "Could not send email. Please try again later."
+msgstr "No se pudo enviar el correo. Por favor, inténtalo más tarde."
+
+msgid "Could not send email. Please try again."
+msgstr "No se pudo enviar el correo. Por favor, inténtalo de nuevo."
+
+msgid "Your chat transcript — %s"
+msgstr "Transcripción de tu chat — %s"
+
+msgid "Smart Chat — My Dashboard"
+msgstr "Smart Chat — Mi panel"
+
+msgid "My Chats"
+msgstr "Mis chats"
+
+msgid "Go Online"
+msgstr "Conectarse"
+
+msgid "Go Offline"
+msgstr "Desconectarse"
+
+msgid "Accept Next Chat"
+msgstr "Aceptar siguiente chat"
+
+msgid "In Chat"
+msgstr "En chat"
+
+msgid "Available"
+msgstr "Disponible"
+
+msgid "Offline"
+msgstr "Desconectado"
+
+msgid "Online"
+msgstr "Conectado"
+
+msgid "%d chat found."
+msgid_plural "%d chats found."
+msgstr[0] "%d chat encontrado."
+msgstr[1] "%d chats encontrados."
+
+msgid "No chats found."
+msgstr "No se encontraron chats."
+
+msgid "Filter"
+msgstr "Filtrar"
+
+msgid "Reset"
+msgstr "Restablecer"
+
+msgid "From:"
+msgstr "Desde:"
+
+msgid "To:"
+msgstr "Hasta:"
+
+msgid "Search:"
+msgstr "Buscar:"
+
+msgid "Customer"
+msgstr "Cliente"
+
+msgid "Started"
+msgstr "Iniciado"
+
+msgid "Duration"
+msgstr "Duración"
+
+msgid "Status"
+msgstr "Estado"
+
+msgid "Transcript"
+msgstr "Transcripción"
+
+msgid "View"
+msgstr "Ver"
+
+msgid "Active"
+msgstr "Activo"
+
+msgid "Closed"
+msgstr "Cerrado"
+
+msgid "Abandoned"
+msgstr "Abandonado"
+
+msgid "Cancelled"
+msgstr "Cancelado"
+
+msgid "Chat History"
+msgstr "Historial de chats"
+
+msgid "Agent:"
+msgstr "Agente:"
+
+msgid "All Agents"
+msgstr "Todos los agentes"
+
+msgid "All"
+msgstr "Todos"
+
+msgid "Chat Transcript #%d"
+msgstr "Transcripción de chat #%d"
+
+msgid "Back to History"
+msgstr "Volver al historial"
+
+msgid "Ended"
+msgstr "Finalizado"
+
+msgid "No messages in this chat."
+msgstr "No hay mensajes en este chat."
+
+msgid "Chat not found."
+msgstr "Chat no encontrado."
+
+msgid "Daily Chat Report"
+msgstr "Informe diario de chat"
+
+msgid "Daily Report"
+msgstr "Informe diario"
+
+msgid "Date:"
+msgstr "Fecha:"
+
+msgid "Report for %s"
+msgstr "Informe del %s"
+
+msgid "Total Chats"
+msgstr "Total de chats"
+
+msgid "Avg Duration"
+msgstr "Duración media"
+
+msgid "Avg First Response"
+msgstr "Primera respuesta media"
+
+msgid "Agent Statistics"
+msgstr "Estadísticas de agentes"
+
+msgid "No agent data for this date."
+msgstr "No hay datos de agentes para esta fecha."
+
+msgid "No chats for this date."
+msgstr "No hay chats para esta fecha."
+
+msgid "Agent Performance"
+msgstr "Rendimiento de agentes"
+
+msgid "Showing data from %1$s to %2$s"
+msgstr "Mostrando datos del %1$s al %2$s"
+
+msgid "Apply"
+msgstr "Aplicar"
+
+msgid "No data found for this period."
+msgstr "No se encontraron datos para este período."
+
+msgid "Completed"
+msgstr "Completados"
+
+msgid "Avg Rating"
+msgstr "Valoración media"
+
+msgid "Chat Overview"
+msgstr "Resumen de chats"
+
+msgid "Completed (%d%%)"
+msgstr "Completados (%d%%)"
+
+msgid "Abandoned (%d%%)"
+msgstr "Abandonados (%d%%)"
+
+msgid "Rating Breakdown"
+msgstr "Desglose de valoraciones"
+
+msgid "No ratings recorded in this period."
+msgstr "No se registraron valoraciones en este período."
+
+msgid "Count"
+msgstr "Cantidad"
+
+msgid "Share"
+msgstr "Proporción"
+
+msgid "Bar"
+msgstr "Barra"
+
+msgid "Total rated"
+msgstr "Total valorados"
+
+msgid "Agents"
+msgstr "Agentes"
+
+msgid "agents currently online (excluding you)."
+msgstr "agentes conectados actualmente (sin contarte a ti)."
+
+msgid "Refresh"
+msgstr "Actualizar"
+
+msgid "Email"
+msgstr "Correo electrónico"
+
+msgid "Current Chat"
+msgstr "Chat actual"
+
+msgid "Last Seen"
+msgstr "Última vez visto"
+
+msgid "Chat Queue"
+msgstr "Cola de chat"
+
+msgid "Queue is empty."
+msgstr "La cola está vacía."
+
+msgid "Position"
+msgstr "Posición"
+
+msgid "Phone"
+msgstr "Teléfono"
+
+msgid "Location"
+msgstr "Ubicación"
+
+msgid "Device"
+msgstr "Dispositivo"
+
+msgid "Desktop"
+msgstr "Escritorio"
+
+msgid "Mobile"
+msgstr "Móvil"
+
+msgid "Wait Time"
+msgstr "Tiempo de espera"
+
+msgid "Waiting Since"
+msgstr "Esperando desde"
+
+msgid "Online Agents"
+msgstr "Agentes conectados"
+
+msgid "Smart Chat Settings"
+msgstr "Ajustes de Smart Chat"
+
+msgid "Chat Box Position"
+msgstr "Posición del chat"
+
+msgid "Bottom Right"
+msgstr "Abajo a la derecha"
+
+msgid "Bottom Left"
+msgstr "Abajo a la izquierda"
+
+msgid "Welcome Message"
+msgstr "Mensaje de bienvenida"
+
+msgid "Shown when the chat box opens."
+msgstr "Se muestra cuando se abre el chat."
+
+msgid "Offline Message"
+msgstr "Mensaje sin conexión"
+
+msgid "Shown when no agents are online."
+msgstr "Se muestra cuando no hay agentes conectados."
+
+msgid "Offline Email Recipients"
+msgstr "Destinatarios del correo sin conexión"
+
+msgid "One email address per line. These will receive messages when no agent is online."
+msgstr "Un correo electrónico por línea. Recibirán los mensajes cuando no haya agentes conectados."
+
+msgid "Show Chat Box On"
+msgstr "Mostrar el chat en"
+
+msgid "All pages"
+msgstr "Todas las páginas"
+
+msgid "Selected pages only"
+msgstr "Solo páginas seleccionadas"
+
+msgid "Save Settings"
+msgstr "Guardar ajustes"
+
+msgid "Settings saved."
+msgstr "Ajustes guardados."
+
+msgid "Settings"
+msgstr "Ajustes"
+
+msgid "New Chat"
+msgstr "Nuevo chat"
+
+msgid "Chat: Online"
+msgstr "Chat: Conectado"
+
+msgid "Chat: Offline"
+msgstr "Chat: Desconectado"
+
+msgid "Toggle your chat availability"
+msgstr "Cambiar tu disponibilidad en el chat"
+
+msgid "Start chat with next customer in queue"
+msgstr "Iniciar chat con el siguiente cliente en cola"
+
+msgid "Chat Queue: %d"
+msgstr "Cola de chat: %d"
+
+msgid "Online Agents: %d"
+msgstr "Agentes conectados: %d"
+
+msgid "You are already in a chat."
+msgstr "Ya estás en un chat."
+
+msgid "No customers in queue."
+msgstr "No hay clientes en la cola."
+
+msgid "No customers waiting."
+msgstr "No hay clientes esperando."
+
+msgid "Chat ended."
+msgstr "Chat finalizado."
+
+msgid "Unauthorized."
+msgstr "No autorizado."
+
+msgid "You do not have permission to view this page."
+msgstr "No tienes permiso para ver esta página."
+
+msgid "You do not have permission to view this transcript."
+msgstr "No tienes permiso para ver esta transcripción."
+
+msgid "You do not have permission."
+msgstr "No tienes permiso."
+
+msgid "%d star"
+msgstr "%d estrella"
+
+msgid "Name: %1$s\nEmail: %2$s\n\nMessage:\n%3$s"
+msgstr "Nombre: %1$s\nCorreo: %2$s\n\nMensaje:\n%3$s"
+
+msgid "Chat with"
+msgstr "Chat con"
+
+msgid "Please allow popups for this site to open the chat window."
+msgstr "Por favor, permite las ventanas emergentes en este sitio para abrir la ventana de chat."
+
+msgid "User has abandoned the chat."
+msgstr "El usuario ha abandonado el chat."
+
+msgid "The agent has left the chat."
+msgstr "El agente ha dejado el chat."
